@@ -1,0 +1,12 @@
+configuration:
+  direct_access:
+    name: Acceso directo en la red doméstica
+    description: >-
+      PixxelSpool también responde en el puerto 8000 de tu red doméstica: para el móvil, los códigos QR de las
+      etiquetas y el lector inalámbrico. Pon una contraseña en PixxelSpool (Opciones › Sistema › Contraseña).
+      Desactivado, PixxelSpool solo se abre en la barra lateral de Home Assistant.
+  reset_password:
+    name: Restablecer contraseña
+    description: >-
+      ¿Olvidaste la contraseña de la app? Actívalo y reinicia la app: la contraseña se elimina y tus datos no cambian.
+      La opción se vuelve a desactivar sola.

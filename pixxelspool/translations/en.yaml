@@ -1,0 +1,12 @@
+configuration:
+  direct_access:
+    name: Direct access in the home network
+    description: >-
+      PixxelSpool also answers on port 8000 in your home network: for the phone, the QR codes on labels and the
+      wireless reader. Set an app password in PixxelSpool (Options › System › Password). Switched off, PixxelSpool
+      only opens in the Home Assistant sidebar.
+  reset_password:
+    name: Reset password
+    description: >-
+      Forgot the app password? Switch this on and restart the app: the password is removed, your data stays as it is.
+      The option switches itself off again.
