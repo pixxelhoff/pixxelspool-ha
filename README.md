@@ -18,7 +18,8 @@ runs, are built in the [main repository](https://github.com/pixxelhoff/PixxelSpo
 ## Local test build
 
 `tools/make-local.sh` builds a copy of the app from a PixxelSpool checkout (its committed state) for Home
-Assistant's `/addons` folder.
+Assistant's local apps folder (`/local_apps` in the Terminal & SSH app, share `local_apps` in Samba; older versions
+of both: `addons`).
 Home Assistant then builds the image on the machine itself (Settings › Apps › App store › Local apps).
 
 [repo-badge]: https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg

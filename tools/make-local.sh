@@ -1,10 +1,11 @@
 #!/bin/sh
-# Build a local test copy of the app for Home Assistant's /addons folder. Home Assistant builds the image itself
+# Build a local test copy of the app for Home Assistant's local apps folder. Home Assistant builds the image itself
 # (Settings › Apps › App store › Local apps), so nothing has to be published.
 #
 #   tools/make-local.sh [PixxelSpool checkout] [git ref]       defaults: ../PixxelSpool, HEAD
 #
-# Result: build/pixxelspool/ – copy that folder to /addons/pixxelspool on Home Assistant.
+# Result: build/pixxelspool/ – copy that folder into the local apps folder on Home Assistant: /local_apps in the
+# Terminal & SSH app, share local_apps in Samba (older versions of both: addons).
 set -eu
 HERE=$(cd "$(dirname "$0")/.." && pwd)
 CORE=${1:-$HERE/../PixxelSpool}
