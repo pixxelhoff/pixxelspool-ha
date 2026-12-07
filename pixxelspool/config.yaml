@@ -27,7 +27,8 @@ panel_admin: true
 host_network: true
 homeassistant_api: true   # sensor states for the storage climate, read only
 usb: true                 # USB NFC readers (ACR122U, ACR1252U)
-uart: true                # PN532 over a serial adapter
+# no "uart": serial ports are not handed to the app. On a Home Assistant server they are mostly Zigbee/Thread
+# sticks, and probing them for a PN532 took Zigbee and Thread down. Readers: wireless reader or USB (PC/SC).
 
 # backups: the app stops for a few seconds, so the database is saved whole (also when the app is not running)
 backup: cold
