@@ -36,10 +36,9 @@ Connect them under Options › Printer and devices › Printer.
 
 ## NFC reader
 
-- **Wireless reader** (recommended): pair it under Options › Printer and devices › NFC reader. It talks to the
-  direct address on port 8000, so *Direct access* must stay on.
-- **USB reader** (ACR122U, ACR1252U) plugged into the Home Assistant machine. With Home Assistant in a virtual machine,
-  pass the USB device through to the VM first.
+In Home Assistant, PixxelSpool works with the **wireless reader**: pair it under Options › Printer and devices › NFC
+reader. It talks to the direct address on port 8000, so *Direct access* must stay on. Readers on a USB cable are not
+supported here. Without a reader, the AMS of your printer can read Bambu Lab spools too.
 
 ## Home Assistant sensors
 
