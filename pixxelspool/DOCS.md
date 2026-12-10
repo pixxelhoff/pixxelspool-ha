@@ -4,7 +4,7 @@ Filament companion for Bambu Lab printers: storage, NFC tags, AMS sync, print ch
 This app runs PixxelSpool inside Home Assistant. It opens in the sidebar, connects to Home Assistant by itself and
 keeps its data in Home Assistant's backups.
 
-> **Experimental.** The app is new. Please report problems on
+> **Experimental.** The app is new and PixxelSpool 1.2 is an alpha version. Please report problems on
 > [GitHub](https://github.com/pixxelhoff/PixxelSpool/issues).
 
 ## Installation
@@ -48,12 +48,16 @@ token to enter. Assign them under Options › Printer and devices › Home Assis
 The app asks for `homeassistant_api`. That access is wide (like an administrator token); PixxelSpool only reads
 sensor states with it.
 
-## Moving from the Mac app, Windows app or a Raspberry Pi
+## Moving from a Raspberry Pi, Mac, Windows or Docker
 
-1. In your current PixxelSpool: Options › System › Backup, switch on *Include credentials* (printer access code),
-   then **Download backup**.
-2. In the app: Options › System › Backup › **Restore backup …** and pick the file.
-3. Pair the wireless reader again: it needs the new address.
+1. Check that it fits: a reader on a USB cable does not work in the app, the wireless reader does.
+2. In your current PixxelSpool: Options › System › Backup, switch on *Include credentials* (printer connection) and
+   choose a password, then **Download backup**.
+3. Install the app and open it. On the first page of the setup assistant tap **Restore from a backup** and pick the file
+   (later: Options › System › Backup › Restore). It replaces what is in the app at that moment.
+4. Switch off the old PixxelSpool, so that two don't run side by side.
+5. The address is a new one: pair the wireless reader again, print labels with QR codes again and set the app password
+   again.
 
 ## Backups
 

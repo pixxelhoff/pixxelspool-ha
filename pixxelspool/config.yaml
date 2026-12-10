@@ -1,7 +1,7 @@
 # PixxelSpool as a Home Assistant app. The image is the regular PixxelSpool image; the app itself only packs it.
 name: PixxelSpool
-# = image tag on GHCR: the first core release with Home Assistant support (planned)
-version: "1.1.0-beta.5"
+# = image tag on GHCR; raise it only after that image has been published
+version: "1.2.0-alpha.1"
 slug: pixxelspool
 description: Filament companion for Bambu Lab printers – storage, NFC, AMS sync, statistics
 url: https://github.com/pixxelhoff/PixxelSpool
