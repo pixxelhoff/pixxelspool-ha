@@ -27,7 +27,29 @@ keeps its data in Home Assistant's backups.
 - **On the go:** through Home Assistant (the companion app or your remote access). PixxelSpool's own remote access
   (Tailscale) is not available in the app.
 
-Port 8000 is fixed. It must be free on your Home Assistant machine.
+Port 8000 is fixed. It must be free on your Home Assistant machine. If another service already uses
+it, PixxelSpool does not start and tells you so in Home Assistant's notifications and in the app's log: stop that service
+or give it another port.
+
+## Sidebar icon
+
+Under **Settings › Apps › PixxelSpool › Configuration** you can enter another icon in *Sidebar icon*, e.g.
+`mdi:printer-3d`, and restart the app. Empty brings the standard back.
+
+Home Assistant only takes icons from its own collection there, not a picture from an app. The PixxelSpool mark in one
+color therefore needs a small file:
+
+1. Save [pixxelspool-icon.js](https://raw.githubusercontent.com/pixxelhoff/pixxelspool-ha/main/sidebar-icon/pixxelspool-icon.js)
+   in Home Assistant as `/config/www/pixxelspool-icon.js`.
+2. Add it to `configuration.yaml` (if `frontend:` is already there, only add the missing lines):
+
+   ```yaml
+   frontend:
+     extra_module_url:
+       - /local/pixxelspool-icon.js
+   ```
+
+3. Restart Home Assistant, then enter `pixxelspool:logo` as the sidebar icon and restart PixxelSpool.
 
 ## Printer
 
@@ -45,8 +67,15 @@ supported here. Without a reader, the AMS of your printer can read Bambu Lab spo
 PixxelSpool reads temperature and humidity sensors for your storage straight from Home Assistant: no address and no
 token to enter. Assign them under Options › Printer and devices › Home Assistant.
 
-The app asks for `homeassistant_api`. That access is wide (like an administrator token); PixxelSpool only reads
-sensor states with it.
+The app asks for `homeassistant_api`. That access is wide (like an administrator token). PixxelSpool uses it to
+read sensor states and the country settings, to set the sidebar icon if you choose one, to send
+messages to the phones you choose, and to show a notification when it can't start.
+
+## Messages on your phone
+
+PixxelSpool can send its notifications (print finished, printer errors, spool almost empty …) to the Home Assistant app on
+your phone: Options › Push notifications › *Through the Home Assistant app*, switch on your phone. Nothing is sent until you
+do. Which messages are sent is set on the same page. A tap opens PixxelSpool in Home Assistant.
 
 ## Moving from a Raspberry Pi, Mac, Windows or Docker
 

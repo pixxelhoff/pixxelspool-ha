@@ -2,6 +2,16 @@
 
 The full changelog of PixxelSpool: [CHANGELOG.md](https://github.com/pixxelhoff/PixxelSpool/blob/main/CHANGELOG.md).
 
+## 1.2.0-alpha.2
+
+- Notifications through the Home Assistant app on your phone: Options › Push notifications (off until you switch on a phone).
+- New option *Sidebar icon*, also with the PixxelSpool mark in one color (see the Documentation tab). Thanks to
+  @flotomation for the idea.
+- If another service already uses port 8000, PixxelSpool says so in Home Assistant's notifications. Thanks to
+  @flotomation for the report.
+- A1 and A1 mini: spools in the AMS lite no longer jump to 100 %; prints are counted off.
+- Home Assistant app on the iPhone: no more empty strip at the top, or on the right of the iPhone Duo.
+
 ## 1.2.0-alpha.1
 
 **This is an alpha version.** It brings many new features, so new bugs may have crept in. Please report what you notice on

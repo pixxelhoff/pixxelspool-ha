@@ -10,3 +10,9 @@ configuration:
     description: >-
       ¿Olvidaste la contraseña de la app? Actívalo y reinicia la app: la contraseña se elimina y tus datos no cambian.
       La opción se vuelve a desactivar sola.
+  sidebar_icon:
+    name: Icono en la barra lateral
+    description: >-
+      Un nombre de icono de Home Assistant, p. ej. mdi:printer-3d o mdi:printer-3d-nozzle (el estándar). Vacío =
+      estándar. Se aplica tras reiniciar la app y recargar la página. El logo de PixxelSpool en un solo color
+      (pixxelspool:logo) necesita antes un pequeño archivo, consulta la pestaña Documentación.
