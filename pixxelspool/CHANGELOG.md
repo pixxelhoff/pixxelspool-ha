@@ -2,6 +2,14 @@
 
 The full changelog of PixxelSpool: [CHANGELOG.md](https://github.com/pixxelhoff/PixxelSpool/blob/main/CHANGELOG.md).
 
+## 1.2.0-alpha.4
+
+- Scan a delivery without a tap: "Store automatically" in the delivery bar. Or "Sort in later": scan everything first,
+  then "Suggest order" puts old and new spools in order in one go.
+- A spool scanned too quickly no longer gets lost, and the delivery bar shows the colors in full.
+- "All done" when tidying up, and a clear message when no NFC reader is connected.
+- The page no longer stays empty after the last spool is tidied up.
+
 ## 1.2.0-alpha.3
 
 - "Spools in the AMS give their slot free" takes effect right away, also for spools that are already in the AMS. If it was
