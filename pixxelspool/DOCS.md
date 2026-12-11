@@ -4,7 +4,7 @@ Filament companion for Bambu Lab printers: storage, NFC tags, AMS sync, print ch
 This app runs PixxelSpool inside Home Assistant. It opens in the sidebar, connects to Home Assistant by itself and
 keeps its data in Home Assistant's backups.
 
-> **Experimental.** The app is new and PixxelSpool 1.2 is an alpha version. Please report problems on
+> **Experimental.** The app is new and PixxelSpool 1.2 is a beta version. Please report problems on
 > [GitHub](https://github.com/pixxelhoff/PixxelSpool/issues).
 
 ## Installation
