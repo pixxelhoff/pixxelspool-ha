@@ -2,6 +2,12 @@
 
 The full changelog of PixxelSpool: [CHANGELOG.md](https://github.com/pixxelhoff/PixxelSpool/blob/main/CHANGELOG.md).
 
+## 1.2.0-alpha.3
+
+- "Spools in the AMS give their slot free" takes effect right away, also for spools that are already in the AMS. If it was
+  switched on already, the update catches up on it. Thanks to @mohoel for the report.
+- Status menu easier to read, and a clearer "Lies in" window for cans and boxes.
+
 ## 1.2.0-alpha.2
 
 - Notifications through the Home Assistant app on your phone: Options › Push notifications (off until you switch on a phone).
