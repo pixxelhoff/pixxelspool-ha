@@ -2,6 +2,15 @@
 
 The full changelog of PixxelSpool: [CHANGELOG.md](https://github.com/pixxelhoff/PixxelSpool/blob/main/CHANGELOG.md).
 
+## 1.2.0-beta.1
+
+- The beta of 1.2. Coming from 1.1.0-beta.4: PixxelSpool now runs in Home Assistant, storages are set up graphically,
+  cans, dry boxes and drying, two printers, deliveries scanned without a tap and a wireless reader to build yourself.
+  Your data stays, a backup is made before the update.
+- Tidying up puts the colors in a sensible row: white, colors, browns, metals, grey to black.
+- Leaving "Set up storage" asks before unapplied changes are lost.
+- Wireless reader: new build page with three ways to build it, firmware 0.5.4 finds a loose wire ("Wiring test").
+
 ## 1.2.0-alpha.4
 
 - Scan a delivery without a tap: "Store automatically" in the delivery bar. Or "Sort in later": scan everything first,
