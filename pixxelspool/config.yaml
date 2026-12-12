@@ -27,8 +27,11 @@ panel_admin: true
 # host network: finds the printers in the home network, and phone and wireless reader reach port 8000
 host_network: true
 homeassistant_api: true   # sensor states for the storage climate, messages to phones, sidebar icon, notice when the port is in use
-# no "usb" and no "uart": only wireless readers here, no devices are handed to the app. On a Home Assistant server
-# serial ports are mostly Zigbee/Thread sticks, and probing them for a PN532 took Zigbee and Thread down.
+# NFC reader on a USB cable plugged into the server: "usb" for card readers (PC/SC, found by themselves), "uart" for a
+# PN532 board. Serial ports on a Home Assistant server are mostly Zigbee/Thread sticks, and probing them for a PN532
+# took Zigbee and Thread down: PixxelSpool never searches them here, only the port chosen in the options is opened.
+usb: true
+uart: true
 
 # backups: the app stops for a few seconds, so the database is saved whole (also when the app is not running)
 backup: cold

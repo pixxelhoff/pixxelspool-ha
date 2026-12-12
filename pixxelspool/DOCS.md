@@ -58,9 +58,16 @@ Connect them under Options › Printer and devices › Printer.
 
 ## NFC reader
 
-In Home Assistant, PixxelSpool works with the **wireless reader**: pair it under Options › Printer and devices › NFC
-reader. It talks to the direct address on port 8000, so *Direct access* must stay on. Readers on a USB cable are not
-supported here. Without a reader, the AMS of your printer can read Bambu Lab spools too.
+In Home Assistant, the **wireless reader** is the way to go: it sits where your spools are. Pair it under Options ›
+Printer and devices › NFC reader. It talks to the direct address on port 8000, so *Direct access* must stay on.
+
+If your Home Assistant server stands right by your spools, a reader on a USB cable works too, plugged into the server.
+Card readers such as the ACR122U are found by themselves. For a PN532 board with USB, choose its port under Options ›
+Printer and devices › NFC reader › *USB reader on the server*. Zigbee and Thread sticks are not listed there, and
+PixxelSpool never searches the ports by itself. Is Home Assistant a virtual machine? Pass the reader through to it
+first, like a Zigbee stick.
+
+Without a reader, the AMS of your printer can read Bambu Lab spools too.
 
 ## Home Assistant sensors
 
@@ -79,7 +86,8 @@ do. Which messages are sent is set on the same page. A tap opens PixxelSpool in 
 
 ## Moving from a Raspberry Pi, Mac, Windows or Docker
 
-1. Check that it fits: a reader on a USB cable does not work in the app, the wireless reader does.
+1. Check that it fits: in the app the wireless reader is the way to go. A reader on a USB cable only works when it is
+   plugged into the Home Assistant server.
 2. In your current PixxelSpool: Options › System › Backup, switch on *Include credentials* (printer connection) and
    choose a password, then **Download backup**.
 3. Install the app and open it. On the first page of the setup assistant tap **Restore from a backup** and pick the file
