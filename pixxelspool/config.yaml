@@ -39,6 +39,7 @@ backup_exclude:
   - "*.tmp"
   - "logs/*"
   - "factory-reset.pending"   # a backup must never bring back a pending factory reset
+  - "archive/*"               # print archive: only with the option "In Home Assistant backups" (then in archive-backup/)
 
 options:
   direct_access: true

@@ -100,6 +100,8 @@ do. Which messages are sent is set on the same page. A tap opens PixxelSpool in 
 
 Home Assistant backups include PixxelSpool's data. PixxelSpool stops for a few seconds while its part of the backup is
 made, so the database is saved whole, and starts again by itself. PixxelSpool's own nightly backups stay as they are.
+The print archive (the kept print files) stays out of them unless you switch on *In Home Assistant backups* under
+Options › Printer › Print archive: it can make every backup a few GB bigger.
 
 ## Updates
 
