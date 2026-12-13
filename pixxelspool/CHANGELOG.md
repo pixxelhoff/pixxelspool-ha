@@ -2,6 +2,14 @@
 
 The full changelog of PixxelSpool: [CHANGELOG.md](https://github.com/pixxelhoff/PixxelSpool/blob/main/CHANGELOG.md).
 
+## 1.3.0-beta.1
+
+- The beta of 1.3: tidying up in three steps, a reworked bulk inventory, a print archive with 3D preview and
+  "Print again" with filament matching, extended printer control (LAN-only mode with developer mode), a USB reader on
+  the Home Assistant server, and French and Dutch. Your data stays, a backup is made before the update.
+- Prices from the Bambu Lab store (EU); "Reset to factory settings" now deletes everything.
+- If you use a password, you sign in once more after the update.
+
 ## 1.2.0-beta.1
 
 - The beta of 1.2. Coming from 1.1.0-beta.4: PixxelSpool now runs in Home Assistant, storages are set up graphically,

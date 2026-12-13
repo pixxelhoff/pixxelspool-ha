@@ -2,7 +2,7 @@
 # are counted separately); the app itself only packs it.
 name: PixxelSpool
 # = image tag on GHCR; raise it only after that image has been published and can be pulled without signing in
-version: "1.2.0-beta.1"
+version: "1.3.0-beta.1"
 slug: pixxelspool
 description: Filament companion for Bambu Lab printers – storage, NFC, AMS sync, statistics
 url: https://github.com/pixxelhoff/PixxelSpool
