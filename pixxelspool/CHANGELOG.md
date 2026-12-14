@@ -4,9 +4,10 @@ The full changelog of PixxelSpool: [CHANGELOG.md](https://github.com/pixxelhoff/
 
 ## 1.3.1-alpha.1
 
-- The alpha of 1.3.1: a print queue, "Check 3MF" with picture, 3D and cost, pairing with Home Assistant with an
-  integration of its own (HACS), a "Next print" button and a plug per printer from Home Assistant, and a virtual
-  printer for Bambu Studio (alpha, not for beginners). Your data stays, a backup is made before the update.
+- The alpha of 1.3.1. **New: PixxelSpool in Home Assistant** with an integration of its own
+  ([HACS](https://github.com/pixxelhoff/pixxelspool-hacs)): entities, events, a "Next print" button and a plug per
+  printer. Also a print queue, "Check 3MF" with picture, 3D and cost, and a virtual printer for Bambu Studio (alpha,
+  not for beginners). Your data stays, a backup is made before the update.
 - Advanced control and remote access now need an app password.
 
 ## 1.3.0-beta.1
