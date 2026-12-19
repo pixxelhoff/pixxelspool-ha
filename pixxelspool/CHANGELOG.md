@@ -2,6 +2,16 @@
 
 The full changelog of PixxelSpool: [CHANGELOG.md](https://github.com/pixxelhoff/PixxelSpool/blob/main/CHANGELOG.md).
 
+## 1.4.0-beta.1
+
+- **Security update:** gaps in sign-in, files and backups are closed. Please update soon.
+- **PixxelScale neo (beta):** a spool holder to build yourself that reads the spool and weighs it.
+- **New in Home Assistant:** cards for your dashboard (printers, AMS, your storage as a shelf of colors, shopping) with
+  version 0.5.0 of the [integration](https://github.com/pixxelhoff/pixxelspool-hacs). Update it as well.
+- Watch the timelapses of your printers, read the invoices of your orders from the PDF, power cost per print, camera as
+  picture-in-picture. Orders, colors, storage, statistics and options are tidied up.
+- Your data stays, a backup is made before the update.
+
 ## 1.3.1-alpha.1
 
 - The alpha of 1.3.1. **New: PixxelSpool in Home Assistant** with an integration of its own
