@@ -54,16 +54,16 @@ color therefore needs a small file:
 ## Printer
 
 The app uses the host network, so PixxelSpool finds your printers in the home network like on any other computer.
-Connect them under Options › Printer and devices › Printer.
+Connect them under Options › Devices and connections › Printer.
 
 ## NFC reader
 
 In Home Assistant, the **wireless reader** is the way to go: it sits where your spools are. Pair it under Options ›
-Printer and devices › NFC reader. It talks to the direct address on port 8000, so *Direct access* must stay on.
+Devices and connections › NFC reader. It talks to the direct address on port 8000, so *Direct access* must stay on.
 
 If your Home Assistant server stands right by your spools, a reader on a USB cable works too, plugged into the server.
 Card readers such as the ACR122U are found by themselves. For a PN532 board with USB, choose its port under Options ›
-Printer and devices › NFC reader › *USB reader on the server*. Zigbee and Thread sticks are not listed there, and
+Devices and connections › NFC reader › *USB reader on the server*. Zigbee and Thread sticks are not listed there, and
 PixxelSpool never searches the ports by itself. Is Home Assistant a virtual machine? Pass the reader through to it
 first, like a Zigbee stick.
 
@@ -72,7 +72,7 @@ Without a reader, the AMS of your printer can read Bambu Lab spools too.
 ## Home Assistant sensors
 
 PixxelSpool reads temperature and humidity sensors for your storage straight from Home Assistant: no address and no
-token to enter. Assign them under Options › Printer and devices › Home Assistant.
+token to enter. Assign them under Options › Devices and connections › Home Assistant.
 
 The app asks for `homeassistant_api`. That access is wide (like an administrator token). PixxelSpool uses it to
 read sensor states and the country settings, to set the sidebar icon if you choose one, to send
