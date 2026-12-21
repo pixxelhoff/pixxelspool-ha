@@ -2,6 +2,17 @@
 
 The full changelog of PixxelSpool: [CHANGELOG.md](https://github.com/pixxelhoff/PixxelSpool/blob/main/CHANGELOG.md).
 
+## 1.4.1-beta.1
+
+- **More control over your printer:** print options and calibration, skipping objects during a print, the K value for each
+  AMS slot, and the print recordings of the X1 and H2 series next to the timelapses.
+- **Pixel clock with AWTRIX NG** (TC001, TC002): shows spools, weights, prints and notices between its own apps.
+- **PixxelScale neo:** a window after weighing, with "Undo". The final version is on
+  [MakerWorld](https://makerworld.com/en/models/3860877).
+- **In Home Assistant:** push messages about a print show the camera picture, and a tap opens what the message is about.
+  One sensor for each spool comes with version 0.6.0 of the [integration](https://github.com/pixxelhoff/pixxelspool-hacs).
+- Your data stays, a backup is made before the update.
+
 ## 1.4.0-beta.1
 
 - **Security update:** gaps in sign-in, files and backups are closed. Please update soon.
