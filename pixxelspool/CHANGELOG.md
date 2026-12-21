@@ -2,6 +2,10 @@
 
 The full changelog of PixxelSpool: [CHANGELOG.md](https://github.com/pixxelhoff/PixxelSpool/blob/main/CHANGELOG.md).
 
+## 1.4.1-beta.2
+
+- Minor bug fixes.
+
 ## 1.4.1-beta.1
 
 - **More control over your printer:** print options and calibration, skipping objects during a print, the K value for each
