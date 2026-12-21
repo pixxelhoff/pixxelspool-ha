@@ -2,6 +2,10 @@
 
 The full changelog of PixxelSpool: [CHANGELOG.md](https://github.com/pixxelhoff/PixxelSpool/blob/main/CHANGELOG.md).
 
+## 1.4.1-beta.3
+
+- **Push through Home Assistant:** the camera picture shows on the iPhone.
+
 ## 1.4.1-beta.2
 
 - Minor bug fixes.
