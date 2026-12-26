@@ -2,6 +2,14 @@
 
 The full changelog of PixxelSpool: [CHANGELOG.md](https://github.com/pixxelhoff/PixxelSpool/blob/main/CHANGELOG.md).
 
+## 1.5.0
+
+- **A new design:** printers, AMS and reader are in the same place on every device, and the running print grows live in 3D.
+- **Prints at a set time** from the queue. If you like, the AMS dries the filament before.
+- **Electricity** of prints and drying per month, with a measuring plug in Home Assistant.
+- **In Home Assistant:** camera and picture of the print as entities, with version 0.6.0 of the [integration](https://github.com/pixxelhoff/pixxelspool-hacs). Update it as well.
+- Security gaps are closed. Your data stays, a backup is made before the update.
+
 ## 1.4.1-beta.3
 
 - **Push through Home Assistant:** the camera picture shows on the iPhone.

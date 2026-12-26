@@ -1,6 +1,7 @@
 # PixxelSpool
 
-Filament companion for Bambu Lab printers – storage, NFC, AMS sync and statistics – as a Home Assistant app.
+Filament companion for Bambu Lab printers as a Home Assistant app: storage, NFC, AMS sync, print archive, queue and
+statistics.
 
 ![Supports aarch64 Architecture][aarch64-shield] ![Supports amd64 Architecture][amd64-shield]
 

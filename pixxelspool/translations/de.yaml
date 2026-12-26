@@ -3,7 +3,7 @@ configuration:
     name: Direkter Zugriff im Heimnetz
     description: >-
       PixxelSpool antwortet zusätzlich auf Port 8000 in deinem Heimnetz: für das Handy, die QR-Codes auf Etiketten und
-      den Funkleser. Lege in PixxelSpool ein App-Kennwort fest (Optionen › System › Kennwort). Ausgeschaltet öffnet sich
+      den kabellosen Leser. Lege in PixxelSpool ein App-Kennwort fest (Optionen › System › Kennwort). Ausgeschaltet öffnet sich
       PixxelSpool nur in der Seitenleiste von Home Assistant.
   reset_password:
     name: Kennwort zurücksetzen

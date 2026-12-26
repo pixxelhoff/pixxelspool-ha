@@ -1,10 +1,10 @@
 # PixxelSpool
 
-Filament companion for Bambu Lab printers: storage, NFC tags, AMS sync, print checks and statistics.
+Filament companion for Bambu Lab printers: storage, NFC tags, AMS sync, print archive, queue and statistics.
 This app runs PixxelSpool inside Home Assistant. It opens in the sidebar, connects to Home Assistant by itself and
 keeps its data in Home Assistant's backups.
 
-> **Experimental.** The app is new and PixxelSpool 1.2 is a beta version. Please report problems on
+> **Experimental.** The app is still young. Please report problems on
 > [GitHub](https://github.com/pixxelhoff/PixxelSpool/issues).
 
 ## Installation
@@ -13,15 +13,17 @@ keeps its data in Home Assistant's backups.
    `https://github.com/pixxelhoff/pixxelspool-ha`.
 2. Install **PixxelSpool** and start it.
 3. Open it from the sidebar (PixxelSpool adds the entry at its first start; you can switch it off on the app's Info
-   page) or with **Open web UI**. The setup assistant guides you through storage, printer and reader.
+   page) or with **Open web UI**. The setup assistant guides you step by step, beginning with storage and
+   printer.
 
 ## Opening PixxelSpool
 
-- **Sidebar:** Home Assistant has signed you in already; PixxelSpool asks for no password there (changing or turning
-  off the password still asks for the current one). Only administrators see the sidebar entry, but treat PixxelSpool
-  as open to everyone who can sign in to Home Assistant.
-- **Directly in the home network:** `http://<your-home-assistant>:8000`. The phone, the QR codes on labels and the
-  wireless reader use this address. **Set an app password** in PixxelSpool (Options › System › Password): everyone in
+- **Sidebar:** Home Assistant has signed you in already. Without an app password PixxelSpool opens at once. With one, each
+  Home Assistant user enters it once, then PixxelSpool remembers that user (changing or turning off the password always
+  asks for the current one). Only administrators see the sidebar entry, but without an app password everyone who can sign
+  in to Home Assistant can open PixxelSpool.
+- **Directly in the home network:** `http://<your-home-assistant>:8000`. The phone, the QR codes on labels, the
+  NFC stickers and the wireless reader use this address. **Set an app password** in PixxelSpool (Options › System › Password): everyone in
   your network can reach port 8000. If you do not need the direct address, switch off *Direct access in the home
   network* in the app's configuration; PixxelSpool then only opens in the sidebar.
 - **On the go:** through Home Assistant (the companion app or your remote access). PixxelSpool's own remote access
@@ -54,7 +56,24 @@ color therefore needs a small file:
 ## Printer
 
 The app uses the host network, so PixxelSpool finds your printers in the home network like on any other computer.
-Connect them under Options › Devices and connections › Printer.
+Connect them under Options › Devices and connections › Printer: you need the IP address, the serial number and the access code
+from the printer's display.
+
+In PixxelSpool your printers are always in the same place: on a computer or tablet in a narrow strip on the left that
+unfolds, on a phone in a bar above the menu.
+
+## Advanced control
+
+Watching a print, the camera, the AMS and the light always work. With advanced control you also pause and stop prints, set
+temperatures, move axes, load filament, dry in the AMS, print again from the archive and let prints from the queue start at
+the time you want. It works without a cloud and without an account.
+
+- The printer needs **LAN-only mode with developer mode**, at your own risk. The Bambu Handy app and the cloud then no longer
+  work with it, until you switch both modes off again.
+- PixxelSpool needs an **app password** (Options › System › Password). Only if you have switched off *Direct access in the
+  home network*, it works without one.
+
+Switch it on under Options › Devices and connections › Advanced control. PixxelSpool shows each step for your printer model.
 
 ## NFC reader
 
@@ -69,20 +88,33 @@ first, like a Zigbee stick.
 
 Without a reader, the AMS of your printer can read Bambu Lab spools too.
 
+**NFC stickers:** readers write a link onto the NFC sticker (NTAG213, 215 or 216) of a spool. Hold your phone against it at home
+and the spool opens. The link leads to the direct address, so *Direct access* must stay on for it. The wireless reader needs
+firmware 0.5.7 or newer, the PixxelScale neo 0.9.4 or newer.
+
 ## Home Assistant sensors
 
 PixxelSpool reads temperature and humidity sensors for your storage straight from Home Assistant: no address and no
 token to enter. Assign them under Options › Devices and connections › Home Assistant.
 
+There you also choose the plug of each printer. If it measures, PixxelSpool notes the electricity of every print and of every
+drying in the AMS. An AMS with its own power supply only counts when it has a measuring plug of its own.
+
+For the other direction, printers, spools and queue as entities and cards on your dashboard, add the
+[PixxelSpool integration](https://github.com/pixxelhoff/pixxelspool-hacs).
+
 The app asks for `homeassistant_api`. That access is wide (like an administrator token). PixxelSpool uses it to
-read sensor states and the country settings, to set the sidebar icon if you choose one, to send
-messages to the phones you choose, and to show a notification when it can't start.
+read sensor states and the country settings, to switch the plugs you assign to your printers, to listen to the
+wireless buttons you teach it and to the answers to its messages, to set the sidebar icon if you choose one, to send
+messages to the phones you choose, to put the camera pictures for these messages into Home Assistant's media folder, and to
+show a notification when it can't start.
 
 ## Messages on your phone
 
 PixxelSpool can send its notifications (print finished, printer errors, spool almost empty …) to the Home Assistant app on
-your phone: Options › Push notifications › *Through the Home Assistant app*, switch on your phone. Nothing is sent until you
+your phone: Options › Alerts and notifications › Push notifications › *Through the Home Assistant app*, switch on your phone. Nothing is sent until you
 do. Which messages are sent is set on the same page. A tap opens PixxelSpool in Home Assistant.
+The message about a spool from the AMS has a button to confirm that it is back in its place, on the Apple Watch too.
 
 ## Moving from a Raspberry Pi, Mac, Windows or Docker
 
@@ -94,19 +126,28 @@ do. Which messages are sent is set on the same page. A tap opens PixxelSpool in 
    (later: Options › System › Backup › Restore). It replaces what is in the app at that moment.
 4. Switch off the old PixxelSpool, so that two don't run side by side.
 5. The address is a new one: pair the wireless reader again, print labels with QR codes again and set the app password
-   again.
+   again. NFC stickers still open spools at the reader. For your phone, write their link again: open the spool, then
+   *NFC sticker*.
+6. The print archive and the print pictures are not part of the backup file.
 
 ## Backups
 
 Home Assistant backups include PixxelSpool's data. PixxelSpool stops for a few seconds while its part of the backup is
-made, so the database is saved whole, and starts again by itself. PixxelSpool's own nightly backups stay as they are.
+made, so the database is saved whole, and starts again by itself. PixxelSpool also makes its own backup every night at 3:30.
 The print archive (the kept print files) stays out of them unless you switch on *In Home Assistant backups* under
-Options › Printer › Print archive: it can make every backup a few GB bigger.
+Options › Devices and connections › Print archive: it can make every backup a few GB bigger.
 
 ## Updates
 
 New versions come through Home Assistant (Settings › Apps). PixxelSpool's own update function is switched off in
-the app.
+the app. Before a big update, make a backup in Home Assistant. To go back to the version before, restore that backup: what
+came later is missing then.
+
+## Counting installations
+
+To know how many people use the project, PixxelSpool downloads a tiny file from GitHub once per version, and GitHub
+counts the downloads. No identifier and nothing from your storage is sent. As with every download, GitHub sees the IP address.
+PixxelSpool asks you before it counts, and you can change it at any time under **Options › About › Privacy**.
 
 ## Forgotten password
 
