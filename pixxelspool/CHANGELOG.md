@@ -2,6 +2,15 @@
 
 The full changelog of PixxelSpool: [CHANGELOG.md](https://github.com/pixxelhoff/PixxelSpool/blob/main/CHANGELOG.md).
 
+## 1.5.1
+
+- **Medals:** 49 of them for what you print, your prints so far included.
+- **Put in the spools:** when a filament is missing in the AMS, PixxelSpool leads you from spool to spool. The queue says which spools the next prints need.
+- **What happened?** After a print that was not finished, PixxelSpool asks for the reason and gives you a piece of advice.
+- **The plug of a printer:** after a tap its button could jump back, so that the next tap switched the wrong way. This is fixed.
+- **In Home Assistant:** unopened spools have their full weight instead of “unknown”. The sensor “Filament printed” comes with version 0.7.0 of the [integration](https://github.com/pixxelhoff/pixxelspool-hacs). Update it as well.
+- Your data stays, a backup is made before the update.
+
 ## 1.5.0
 
 - **A new design:** printers, AMS and reader are in the same place on every device, and the running print grows live in 3D.
