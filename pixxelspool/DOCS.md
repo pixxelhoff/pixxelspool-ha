@@ -1,6 +1,7 @@
 # PixxelSpool
 
-Filament companion for Bambu Lab printers: storage, NFC tags, AMS sync, print archive, queue and statistics.
+Your spools, printers and projects in one place, for printers from Bambu Lab: storage, NFC tags, AMS sync, print archive,
+queue and statistics.
 This app runs PixxelSpool inside Home Assistant. It opens in the sidebar, connects to Home Assistant by itself and
 keeps its data in Home Assistant's backups.
 

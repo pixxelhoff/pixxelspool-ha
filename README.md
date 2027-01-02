@@ -1,7 +1,7 @@
 # PixxelSpool for Home Assistant
 
-App repository for [PixxelSpool](https://github.com/pixxelhoff/PixxelSpool), the filament companion for Bambu Lab
-printers.
+App repository for [PixxelSpool](https://github.com/pixxelhoff/PixxelSpool), your spools, printers and
+projects in one place, for printers from Bambu Lab. What it can do, with a demo to try out: [pixxelspool.com](https://pixxelspool.com).
 
 [![Add repository to Home Assistant][repo-badge]][repo-link]
 

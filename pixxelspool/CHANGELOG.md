@@ -2,6 +2,18 @@
 
 The full changelog of PixxelSpool: [CHANGELOG.md](https://github.com/pixxelhoff/PixxelSpool/blob/main/CHANGELOG.md).
 
+## 1.5.2
+
+- **Projects:** plan an order or a gift with its colors and print files, see what is finished, and put the rest into the queue with one tap.
+- **A schedule for a project:** it spreads the prints over your printers, around the hours you are there. Confirm that the build plate is empty, and the next print starts by itself.
+- **Messages through Telegram,** and the running print on the lock screen of your phone through the Home Assistant app.
+- **Dynamic electricity prices:** choose a sensor with your price, and every print costs what the electricity cost while it ran.
+- **The plug of a printer** can switch off by itself after a print, once the printer has cooled down. Off until you turn it on.
+- **Storages without exact slots:** it is enough to know the rod, the level or the box.
+- **In Home Assistant:** version 0.7.1 of the [integration](https://github.com/pixxelhoff/pixxelspool-hacs) shows when a printer calibrates. Update it as well.
+- New: [pixxelspool.com](https://pixxelspool.com), with a demo to try out in the browser.
+- Your data stays, a backup is made before the update.
+
 ## 1.5.1
 
 - **Medals:** 49 of them for what you print, your prints so far included.
